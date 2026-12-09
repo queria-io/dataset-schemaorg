@@ -1,10 +1,17 @@
 $schema: https://tabledoc.queria.io/schemas/dataset/v1.json
 name: schemaorg
-title: schema.org の語彙
-description: |-
-  schema.org が定める型とプロパティの語彙です。Web ページの構造化データで世界的に使われている語彙で、毎月 schema.org の最新のバージョンから取得し直します。
+title:
+  ja: schema.org の語彙
+  en: schema.org Vocabulary
+description:
+  ja: |-
+    schema.org が定める型とプロパティの語彙です。Web ページの構造化データで世界的に使われている語彙で、毎月 schema.org の最新のバージョンから取得し直します。
 
-  出典：schema.org。Queria が加工したものです。
+    出典：schema.org。Queria が加工したものです。
+  en: |-
+    The vocabulary of types and properties defined by schema.org. It is a vocabulary used worldwide for structured data on web pages. Every month, it is retrieved again from the latest version of schema.org.
+
+    Source: schema.org. Processed by Queria.
 image: cover.png
 topics:
   - 語彙
@@ -12,7 +19,7 @@ topics:
   - データ標準
   - 構造化データ
   - schema.org
-language: en
+language: ja
 licenses:
   - id: CC-BY-SA-3.0
     url: https://creativecommons.org/licenses/by-sa/3.0/
@@ -37,5 +44,5 @@ contributors:
 
 update_frequency: monthly
 schemas:
-  - name: vocab
+  - name: vocabulary
     title: 語彙
