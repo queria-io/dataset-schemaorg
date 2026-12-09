@@ -10,8 +10,8 @@ schema.org は GitHub（[schemaorg/schemaorg](https://github.com/schemaorg/schem
 
 | 原典 | テーブル |
 | --- | --- |
-| `schemaorg-current-https-types.csv` | `vocab.type` |
-| `schemaorg-current-https-properties.csv` | `vocab.property`、`vocab.type_property` |
+| `schemaorg-current-https-types.csv` | `vocabulary.types` |
+| `schemaorg-current-https-properties.csv` | `vocabulary.properties`、`vocabulary.type_properties` |
 
 - schema.org の語彙の定義は CC BY-SA 3.0 で提供されています。このデータセットも CC BY-SA 3.0 です
 
@@ -19,9 +19,9 @@ schema.org は GitHub（[schemaorg/schemaorg](https://github.com/schemaorg/schem
 
 | テーブル | 内容 | 行数（30.1） |
 | --- | --- | ---: |
-| `vocab.type` | 型。1 行が 1 型 | 1,485 |
-| `vocab.property` | プロパティ。1 行が 1 プロパティ | 1,538 |
-| `vocab.type_property` | 型が直接持てるプロパティ。1 行が 1 型の 1 プロパティ | 2,335 |
+| `vocabulary.types` | 型。1 行が 1 型 | 1,485 |
+| `vocabulary.properties` | プロパティ。1 行が 1 プロパティ | 1,538 |
+| `vocabulary.type_properties` | 型が直接持てるプロパティ。1 行が 1 型の 1 プロパティ | 2,335 |
 
 ## 使い方
 
@@ -29,15 +29,15 @@ schema.org は GitHub（[schemaorg/schemaorg](https://github.com/schemaorg/schem
 
 ```sql
 SELECT p.name, p.snake_case_name, p.range
-FROM schemaorg.vocab.type_property AS tp
-JOIN schemaorg.vocab.property AS p ON p.name = tp.property_name
+FROM schemaorg.vocabulary.type_properties AS tp
+JOIN schemaorg.vocabulary.properties AS p ON p.name = tp.property_name
 WHERE tp.type_name = 'PostalAddress'
 ORDER BY p.name;
 ```
 
 ## 収録範囲の注意
 
-- `vocab.type_property` は `vocab.property` の `domain` を 1 行ずつに分けたものです。親の型から受け継ぐプロパティは含みません
+- `vocabulary.type_properties` は `vocabulary.properties` の `domain` を 1 行ずつに分けたものです。親の型から受け継ぐプロパティは含みません
 - `domain`・`range`・`parent` は、値が複数あるとき `|` 区切りで入っています
 - `superseded_by` に値がある型・プロパティは非推奨です
 - 説明（`description`）は原典の英語の説明から HTML のタグを除いたものです
