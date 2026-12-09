@@ -1,9 +1,16 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 型とプロパティの対応
-description: |-
-  型が直接持てるプロパティです。1 行が 1 型の 1 プロパティです。
+title:
+  ja: 型とプロパティの対応
+  en: Type and property mapping
+description:
+  ja: |-
+    型が直接持てるプロパティです。1 行が 1 型の 1 プロパティです。
 
-  - 親の型から受け継ぐプロパティは含みません
+    - 親の型から受け継ぐプロパティは含みません
+  en: |-
+    The properties that a type has directly. Each row is one property of one type.
+
+    - Properties inherited from parent types are not included
 sources: [releases]
 columns:
   - name: version
@@ -15,4 +22,4 @@ columns:
     title: プロパティ名
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 と同じ値です

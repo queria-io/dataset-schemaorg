@@ -1,9 +1,16 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: プロパティ
-description: |-
-  schema.org のプロパティ（postalCode、latitude など）です。1 行が 1 プロパティです。
+title:
+  ja: プロパティ
+  en: Properties
+description:
+  ja: |-
+    schema.org のプロパティ（postalCode、latitude など）です。1 行が 1 プロパティです。
 
-  - snake_case_name は Queria の列名にするときの形です
+    - snake_case_name は Queria の列名にするときの形です
+  en: |-
+    Properties of schema.org (such as postalCode and latitude). Each row is one property.
+
+    - snake_case_name is the form to use as a Queria column name
 sources:
   - id: releases
     url: https://github.com/schemaorg/schemaorg/tree/main/data/releases
@@ -36,7 +43,7 @@ columns:
     title: 逆のプロパティ
   - name: superseded_by
     title: 後継のプロパティ
-    description: 値があれば非推奨です。こちらを使います
+    description: 値があれば非推奨です。後継のプロパティを使ってください
   - name: source_sha256
     title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 に当たります
+    description: この行を読んだファイルの SHA-256 です。source_files の sha256 と同じ値です
