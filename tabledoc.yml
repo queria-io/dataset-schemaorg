@@ -37,5 +37,5 @@ contributors:
 
 update_frequency: monthly
 schemas:
-  - name: vocab
+  - name: vocabulary
     title: 語彙
