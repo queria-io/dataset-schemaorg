@@ -17,33 +17,69 @@ sources:
 primary_key: [name]
 columns:
   - name: version
-    title: バージョン
+    title:
+      ja: バージョン
+      en: Version
   - name: name
-    title: プロパティ名
+    title:
+      ja: プロパティ名
+      en: Property name
   - name: uri
     title: URI
   - name: snake_case_name
-    title: snake_case の名前
-    description: name を snake_case にしたもの（postalCode → postal_code）
+    title:
+      ja: snake_case の名前
+      en: snake_case name
+    description:
+      ja: name を snake_case にしたもの（postalCode → postal_code）
+      en: name converted to snake_case (postalCode → postal_code)
   - name: description
-    title: 説明
-    description: 原典の説明（英語）から HTML のタグを除いたもの
+    title:
+      ja: 説明
+      en: Description
+    description:
+      ja: 原典の説明（英語）から HTML のタグを除いたもの
+      en: Description in the source (English) with HTML tags removed
   - name: domain
-    title: 持てる型
-    description: このプロパティを持てる型。| 区切り
+    title:
+      ja: 持てる型
+      en: Types that can have it
+    description:
+      ja: このプロパティを持てる型。| 区切り
+      en: Types that can have this property. Separated by |
   - name: range
-    title: 値の型
-    description: 値に入れられる型。| 区切り
+    title:
+      ja: 値の型
+      en: Value type
+    description:
+      ja: 値に入れられる型。| 区切り
+      en: Types that can be put in the value. Separated by |
   - name: parent
-    title: 親のプロパティ
+    title:
+      ja: 親のプロパティ
+      en: Parent property
   - name: equivalent_property
-    title: 同等のプロパティ
-    description: schema.org の外の同じ意味のプロパティの URI
+    title:
+      ja: 同等のプロパティ
+      en: Equivalent property
+    description:
+      ja: schema.org の外の同じ意味のプロパティの URI
+      en: URI of a property outside schema.org with the same meaning
   - name: inverse_of
-    title: 逆のプロパティ
+    title:
+      ja: 逆のプロパティ
+      en: Inverse property
   - name: superseded_by
-    title: 後継のプロパティ
-    description: 値があれば非推奨です。後継のプロパティを使ってください
+    title:
+      ja: 後継のプロパティ
+      en: Successor property
+    description:
+      ja: 値があれば非推奨です。後継のプロパティを使ってください
+      en: If there is a value, it is deprecated. Use the successor property
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 と同じ値です
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 と同じ値です
+      en: SHA-256 of the file from which this row was read. Same value as sha256 in source_files

@@ -14,12 +14,22 @@ description:
 sources: [releases]
 columns:
   - name: version
-    title: バージョン
+    title:
+      ja: バージョン
+      en: Version
   - name: type_name
-    title: 型名
+    title:
+      ja: 型名
+      en: Model name
     dimension: categorical
   - name: property_name
-    title: プロパティ名
+    title:
+      ja: プロパティ名
+      en: Property name
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 と同じ値です
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 と同じ値です
+      en: SHA-256 of the file from which this row was read. Same value as sha256 in source_files
