@@ -15,26 +15,54 @@ sources: [releases]
 primary_key: [name]
 columns:
   - name: version
-    title: バージョン
+    title:
+      ja: バージョン
+      en: Version
   - name: name
-    title: 型名
+    title:
+      ja: 型名
+      en: Model name
   - name: uri
     title: URI
   - name: description
-    title: 説明
-    description: 原典の説明（英語）から HTML のタグを除いたもの
+    title:
+      ja: 説明
+      en: Description
+    description:
+      ja: 原典の説明（英語）から HTML のタグを除いたもの
+      en: Description in the source (English) with HTML tags removed
   - name: parent
-    title: 親の型
-    description: 親が複数のときは | 区切り
+    title:
+      ja: 親の型
+      en: Parent type
+    description:
+      ja: 親が複数のときは | 区切り
+      en: Separated by | when there are several parents
   - name: enumeration_type
-    title: 列挙の型
-    description: この型が列挙値のとき、その列挙の型
+    title:
+      ja: 列挙の型
+      en: Enumeration type
+    description:
+      ja: この型が列挙値のとき、その列挙の型
+      en: The enum type, when this type is an enumerated value
   - name: equivalent_class
-    title: 同等のクラス
-    description: schema.org の外の同じ意味のクラスの URI
+    title:
+      ja: 同等のクラス
+      en: Equivalent class
+    description:
+      ja: schema.org の外の同じ意味のクラスの URI
+      en: URI of a class outside schema.org with the same meaning
   - name: superseded_by
-    title: 後継の型
-    description: 値があれば非推奨です。後継の型を使ってください
+    title:
+      ja: 後継の型
+      en: Successor type
+    description:
+      ja: 値があれば非推奨です。後継の型を使ってください
+      en: If there is a value, it is deprecated. Use the successor type
   - name: source_sha256
-    title: 元のファイルの SHA-256
-    description: この行を読んだファイルの SHA-256 です。source_files の sha256 と同じ値です
+    title:
+      ja: 元のファイルの SHA-256
+      en: SHA-256 of the source file
+    description:
+      ja: この行を読んだファイルの SHA-256 です。source_files の sha256 と同じ値です
+      en: SHA-256 of the file from which this row was read. Same value as sha256 in source_files
