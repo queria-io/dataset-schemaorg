@@ -14,11 +14,18 @@ description:
     Source: schema.org. Processed by Queria.
 image: cover.png
 topics:
-  - 語彙
-  - メタデータ
-  - データ標準
-  - 構造化データ
-  - schema.org
+  ja:
+    - 語彙
+    - メタデータ
+    - データ標準
+    - 構造化データ
+    - schema.org
+  en:
+    - vocabulary
+    - metadata
+    - data standards
+    - structured data
+    - schema.org
 language: ja
 licenses:
   - id: CC-BY-SA-3.0
