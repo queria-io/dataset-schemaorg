@@ -1,0 +1,69 @@
+{
+  "name": "schemaorg",
+  "title": {
+    "ja": "schema.org の語彙",
+    "en": "schema.org Vocabulary"
+  },
+  "description": {
+    "ja": "schema.org が定める型とプロパティの語彙です。Web ページの構造化データで世界的に使われている語彙で、毎月 schema.org の最新のバージョンから取得し直します。\n\n出典：schema.org。Queria が加工したものです。",
+    "en": "The vocabulary of types and properties defined by schema.org. It is a vocabulary used worldwide for structured data on web pages. Every month, it is retrieved again from the latest version of schema.org.\n\nSource: schema.org. Processed by Queria."
+  },
+  "image": "cover.png",
+  "topics": {
+    "ja": [
+      "語彙",
+      "メタデータ",
+      "データ標準",
+      "構造化データ",
+      "schema.org"
+    ],
+    "en": [
+      "vocabulary",
+      "metadata",
+      "data standards",
+      "structured data",
+      "schema.org"
+    ]
+  },
+  "language": "ja",
+  "licenses": [
+    {
+      "id": "CC-BY-SA-3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "title": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+      "commercial_use": true,
+      "share_alike": true,
+      "attribution_required": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "schema",
+      "title": "schema.org",
+      "url": "https://schema.org/"
+    },
+    {
+      "id": "schemaorg",
+      "title": "schemaorg/schemaorg",
+      "url": "https://github.com/schemaorg/schemaorg"
+    }
+  ],
+  "contributors": [
+    {
+      "id": "schema",
+      "title": "schema.org",
+      "url": "https://schema.org/",
+      "roles": [
+        "rightsHolder"
+      ]
+    }
+  ],
+  "update_frequency": "monthly",
+  "$schema": "https://fdl.queria.io/schemas/dataset/v1.json",
+  "fdl:id": "01a2b051-4200-7edd-a024-15ab6655adfa",
+  "repository": "https://github.com/queria-io/dataset-schemaorg",
+  "fdl:dbt": {
+    "manifest": "target/manifest.json",
+    "sql": true
+  }
+}
