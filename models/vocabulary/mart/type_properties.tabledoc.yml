@@ -11,6 +11,7 @@ description:
     The properties that a type has directly. Each row is one property of one type.
 
     - Properties inherited from parent types are not included
+primary_key: [version, type_name, property_name]
 sources: [releases]
 columns:
   - name: version
